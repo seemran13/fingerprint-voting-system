@@ -1,0 +1,50 @@
+{
+  "mode": "synthetic",
+  "dataset": {
+    "subjects": 60,
+    "images": 180
+  },
+  "pairs_tested": {
+    "genuine": 180,
+    "impostor": 300
+  },
+  "operating_threshold": 0.12,
+  "far_at_operating_threshold": 0.0,
+  "frr_at_operating_threshold": 0.1111,
+  "accuracy_at_operating_threshold": 0.9583,
+  "equal_error_rate": {
+    "far": 0.0067,
+    "frr": 0.0056,
+    "threshold": 0.065
+  },
+  "score_stats": {
+    "genuine_mean": 0.1612,
+    "impostor_mean": 0.0313
+  },
+  "performance": [
+    {
+      "db_size": 10,
+      "total_identification_ms": 12.6,
+      "avg_per_comparison_ms": 1.26,
+      "throughput_identifications_per_sec": 79.34
+    },
+    {
+      "db_size": 50,
+      "total_identification_ms": 64.13,
+      "avg_per_comparison_ms": 1.283,
+      "throughput_identifications_per_sec": 15.59
+    },
+    {
+      "db_size": 100,
+      "total_identification_ms": 126.9,
+      "avg_per_comparison_ms": 1.269,
+      "throughput_identifications_per_sec": 7.88
+    },
+    {
+      "db_size": 180,
+      "total_identification_ms": 232.28,
+      "avg_per_comparison_ms": 1.29,
+      "throughput_identifications_per_sec": 4.31
+    }
+  ]
+}
